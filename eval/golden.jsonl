@@ -1,0 +1,10 @@
+{"question": "What is the write-off limit for a team lead?", "role": "ops_analyst", "expect_doc": "POL-OPS-011", "expect_text": "1,000"}
+{"question": "Who can approve a write-off above USD 25,000?", "role": "ops_approver", "expect_doc": "POL-OPS-011", "expect_text": "Finance Controller"}
+{"question": "When must a sanctions potential match be escalated?", "role": "ops_analyst", "expect_doc": "POL-SAN-002", "expect_text": "1 hour"}
+{"question": "What wallet risk score requires escalation on the stablecoin rail?", "role": "ops_analyst", "expect_doc": "POL-AML-004", "expect_text": "70"}
+{"question": "What is the per-transfer limit in the stablecoin pilot?", "role": "treasury", "expect_doc": "OPS-DA-001", "expect_text": "2,000,000"}
+{"question": "How is a mistaken stablecoin transfer corrected?", "role": "ops_analyst", "expect_doc": "OPS-DA-001", "expect_text": "reversing transfer"}
+{"question": "What is the cut-off time for EUR payments?", "role": "guest", "expect_doc": "OPS-PAY-007", "expect_text": "11:00"}
+{"question": "Why do SHA payments cause amount mismatches?", "role": "ops_analyst", "expect_doc": "OPS-PAY-007", "expect_text": "deducted"}
+{"question": "How long are alert decisions retained?", "role": "auditor", "expect_doc": "POL-AML-004", "expect_text": "5 years"}
+{"question": "Can account numbers be sent to an external AI service?", "role": "ops_analyst", "expect_doc": "STD-DATA-003", "expect_text": "masked"}
